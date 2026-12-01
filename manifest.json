@@ -34,12 +34,12 @@
     "category": "General",
     "versions": [
       {
-        "version": "2.1.0.0",
-        "changelog": "Les tags s'affichent en bulles directement sur la page d'accueil de Jellyfin ; un clic liste les vidéos juste en dessous (tags cumulables, tri, période d'ajout ou de modification, recherche).",
+        "version": "2.1.1.0",
+        "changelog": "Les tags sont placés en tête de l'accueil, juste sous l'en-tête de Jellyfin (ils n'étaient plus recouverts par l'en-tête).",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/kimtaro974/jellyfin-plugins/releases/download/auto-tags-v2.1.0.0/AutoTags_2.1.0.0.zip",
-        "checksum": "74bb47923b174082316a50e9e900aa00",
-        "timestamp": "2026-12-01T15:00:00Z"
+        "sourceUrl": "https://github.com/kimtaro974/jellyfin-plugins/releases/download/auto-tags-v2.1.1.0/AutoTags_2.1.1.0.zip",
+        "checksum": "8aefabeca645baa92fdf62e26a59737f",
+        "timestamp": "2026-12-01T17:00:00Z"
       }
     ]
   }
