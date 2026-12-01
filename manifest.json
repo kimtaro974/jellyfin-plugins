@@ -28,18 +28,18 @@
   {
     "guid": "7b1e5d2a-3c64-4f0a-9d58-2a6f1c0e9b43",
     "name": "Classement automatique",
-    "description": "Classe les vidéos par étiquettes tirées de leur nom de fichier et de leur dossier, et affiche un bandeau de tags cliquables dans Jellyfin : plusieurs tags cumulables, tri, période d'ajout ou de modification, recherche.",
-    "overview": "Bandeau de tags cliquables et classement automatique",
+    "description": "Classe les vidéos par étiquettes tirées de leur nom de fichier et de leur dossier, et affiche les tags en bulles cliquables sur la page d'accueil de Jellyfin : tags cumulables, tri, période d'ajout ou de modification, recherche.",
+    "overview": "Tags en bulles cliquables sur l'accueil et classement automatique",
     "owner": "kimtaro974",
     "category": "General",
     "versions": [
       {
-        "version": "2.0.0.0",
-        "changelog": "Classement d'après les mots des noms de fichiers et le dossier d'origine, bandeau de tags cliquables (tags cumulables, tri, période d'ajout ou de modification, recherche).",
+        "version": "2.1.0.0",
+        "changelog": "Les tags s'affichent en bulles directement sur la page d'accueil de Jellyfin ; un clic liste les vidéos juste en dessous (tags cumulables, tri, période d'ajout ou de modification, recherche).",
         "targetAbi": "12.4.0.0",
-        "sourceUrl": "https://github.com/kimtaro974/jellyfin-plugins/releases/download/auto-tags-v2.0.0.0/AutoTags_2.0.0.0.zip",
-        "checksum": "a7084dda8715c7a135f26f8279a45cbe",
-        "timestamp": "2026-12-01T12:00:00Z"
+        "sourceUrl": "https://github.com/kimtaro974/jellyfin-plugins/releases/download/auto-tags-v2.1.0.0/AutoTags_2.1.0.0.zip",
+        "checksum": "74bb47923b174082316a50e9e900aa00",
+        "timestamp": "2026-12-01T15:00:00Z"
       }
     ]
   }
